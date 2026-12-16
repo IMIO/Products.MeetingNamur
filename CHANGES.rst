@@ -4,7 +4,7 @@ Products.MeetingNamur Changelog
 Older versions than 3.0 can be found at http://svn.communesplone.org/svn/communesplone/MeetingNamur/tags/
 The Products.MeetingNamur version must be the same as the Products.PloneMeeting version
 
-4.2.4 (unreleased)
+4.2.4 (2026-12-16)
 ------------------
 
 - Re-sync `meetingitem_view.pt` with `Products.PloneMeeting` 4.2.28.25
