@@ -18,6 +18,9 @@ The Products.MeetingNamur version must be the same as the Products.PloneMeeting 
   `emergencyMotivation` to `meetingitem_edit.pt`, they were not editable in
   the edit form.  The Namur order of the fields is kept.
   [gbastien]
+- Added missing final newline to `README.rst`, the changelog title was
+  rendered in the README paragraph of the package long description.
+  [gbastien]
 
 
 4.2.3 (2025-10-29)
