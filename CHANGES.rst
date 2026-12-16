@@ -7,7 +7,17 @@ The Products.MeetingNamur version must be the same as the Products.PloneMeeting 
 4.2.4 (unreleased)
 ------------------
 
-- Nothing changed yet.
+- Re-sync `meetingitem_view.pt` with `Products.PloneMeeting` 4.2.28.25
+  (restricted copy groups, meeting deadline date, emergency motivation, item
+  external infos, `no_meeting` workflow adaptation, ...), restored the
+  proposing group and groups in charge displayed as structure, the item
+  attendees drag and drop and the number of meeting attendees that were
+  reverted in 4.2.0.  Namur specific parts and order of fields are kept.
+  [gbastien]
+- Added missing fields `restrictedCopyGroups`, `meetingDeadlineDate` and
+  `emergencyMotivation` to `meetingitem_edit.pt`, they were not editable in
+  the edit form.  The Namur order of the fields is kept.
+  [gbastien]
 
 
 4.2.3 (2025-10-29)
